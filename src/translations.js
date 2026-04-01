@@ -45,7 +45,8 @@ export const translations = {
       { name: "Rodrigo T.", city: "RJ", result: "R$ 9.200", period: "em 90 dias", text: "Criei 4 apps em 3 meses. Um deles virou SaaS e hoje roda de forma recorrente. Meu custo de desenvolvimento: zero. Minha margem: 100%." },
     ],
     authorTitle: "Quem vai te ensinar",
-    authorSubtitle: "Fundador do método Império Digital",
+    authorName: "Founder Expert",
+    authorSubtitle: "Fundador do Código de liberdade Digital",
     authorText: [
       "Mais de <strong class='text-white'>3.200 alunos formados</strong>. Mais de <strong class='text-white'>R$ 2M gerados em projetos</strong> criados com IA. Metodologias testadas e aplicadas em projetos reais no Brasil, Portugal e EUA — muitos deles entregues em <strong class='text-white'>menos de 1 hora</strong>.",
       "Nada de teoria. Nada de \"e aí, estudou hoje?\". É método baseado em resultados reais — o mesmo que você aplica no primeiro dia e já pode cobrar de um cliente na mesma semana."
@@ -150,7 +151,8 @@ export const translations = {
       { name: "Rodrigo T.", city: "Miami", result: "$1,850", period: "in 90 days", text: "I created 4 apps in 3 months. One of them became a SaaS and runs recurring business today. My development cost: zero. My margin: 100%." },
     ],
     authorTitle: "Who will teach you",
-    authorSubtitle: "Founder of the Digital Empire method",
+    authorName: "Founder Expert",
+    authorSubtitle: "Founder of the Digital Freedom Code",
     authorText: [
       "More than <strong class='text-white'>3,200 trained students</strong>. More than <strong class='text-white'>$400k generated in projects</strong> created with AI. Methodologies tested and applied in real projects in Brazil, Portugal, and the USA — many of them delivered in <strong class='text-white'>less than 1 hour</strong>.",
       "No theory. No \"did you study today?\". It's a method based on real results — the same one you apply on day 1 and can already charge a client that same week."
@@ -255,7 +257,8 @@ export const translations = {
       { name: "Rodrigo T.", city: "BUE", result: "$1,650", period: "en 90 dias", text: "Creé 4 apps en 3 meses. Una de ellas se convirtió en SaaS y hoy funciona de forma recurrente. Mi costo de desarrollo: cero. Mi margen: 100%." },
     ],
     authorTitle: "Quién te va a enseñar",
-    authorSubtitle: "Fundador del método Império Digital",
+    authorName: "Founder Expert",
+    authorSubtitle: "Fundador del Código de Libertad Digital",
     authorText: [
       "Mais de <strong class='text-white'>3.200 alumnos formados</strong>. Mais de <strong class='text-white'>$350k generados en proyectos</strong> creados con IA. Metodologias probadas y aplicadas en proyectos reales en Brasil, Portugal y EUA — muitos de ellos entregues em <strong class='text-white'>menos de 1 hora</strong>.",
       "Nada de teoria. Nada de \"¿estudiaste hoy?\". É um método baseado em resultados reales — el mismo que aplicas el primer dia y ya puedes cobrar a un cliente esa misma semana."

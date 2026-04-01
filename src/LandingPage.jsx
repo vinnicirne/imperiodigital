@@ -136,26 +136,81 @@ export default function LandingPage({ lang = 'pt' }) {
         {t.urgency}
       </div>
 
-      {/* 1. HERO */}
-      <section className="relative pt-20 md:pt-32 pb-20 px-4 max-w-5xl mx-auto text-center">
-        <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[700px] h-[700px] bg-emerald-600/8 rounded-full blur-[150px] -z-10 pointer-events-none" />
-        <FadeIn delay={0.1}>
-          <div className="inline-block border border-emerald-500/40 bg-emerald-500/10 text-emerald-400 px-4 py-1.5 rounded-full text-xs font-bold tracking-widest uppercase mb-8">
-            {t.badge}
+      {/* =================== 1. HERO - ESTILO PREMIUM (REFERÊNCIA: EFFATA/GOLDEN ADS) =================== */}
+      <section className="relative min-h-[90vh] flex items-center pt-16 md:pt-0 pb-16 px-4 overflow-hidden">
+        
+        {/* Luzes de Fundo (Depth) */}
+        <div className="absolute top-1/4 -left-1/4 w-[600px] h-[600px] bg-emerald-600/10 rounded-full blur-[160px] -z-10 pointer-events-none animate-pulse" />
+        <div className="absolute bottom-1/4 -right-1/4 w-[500px] h-[500px] bg-cyan-600/10 rounded-full blur-[140px] -z-10 pointer-events-none" />
+
+        <div className="max-w-7xl mx-auto w-full grid lg:grid-cols-2 gap-12 items-center relative z-10">
+          
+          {/* LADO ESQUERDO: O HOOK (TEXTO) */}
+          <div className="text-left">
+            <FadeIn delay={0.1}>
+              <div className="inline-flex items-center gap-2 border border-emerald-500/30 bg-emerald-500/10 text-emerald-400 px-4 py-2 rounded-full text-xs font-black tracking-widest uppercase mb-8 backdrop-blur-sm">
+                <Sparkles size={14} className="animate-bounce" />
+                {t.badge || "Método Império Digital com IA"}
+              </div>
+            </FadeIn>
+
+            <FadeIn delay={0.15}>
+              <h1 className="text-5xl md:text-7xl lg:text-[5rem] font-black tracking-tight text-white mb-8 leading-[0.95] drop-shadow-2xl" dangerouslySetInnerHTML={{ __html: t.heroTitle }} />
+            </FadeIn>
+
+            <FadeIn delay={0.25} className="max-w-2xl">
+              <p className="text-lg md:text-xl text-neutral-400 mb-12 font-medium leading-relaxed" dangerouslySetInnerHTML={{ __html: t.heroSub }} />
+            </FadeIn>
+
+            <FadeIn delay={0.35}>
+              <div className="flex flex-col items-start gap-6">
+                <CTAButton text={t.cta} sub={t.ctaSub} />
+                
+                {/* Social Proof Micro */}
+                <div className="flex flex-wrap items-center gap-6 text-sm text-neutral-500 mt-4">
+                  <div className="flex items-center gap-2 border-r border-white/10 pr-6">
+                    <Users size={18} className="text-emerald-500" /> 
+                    <span><strong className="text-white text-lg">{t.socialUsers.split(' ')[0]}</strong> {t.socialUsers.split(' ').slice(1).join(' ')}</span>
+                  </div>
+                  <div className="flex items-center gap-2">
+                    <ShieldCheck size={18} className="text-emerald-500" /> 
+                    <span>{t.socialShield}</span>
+                  </div>
+                </div>
+              </div>
+            </FadeIn>
           </div>
-        </FadeIn>
-        <FadeIn delay={0.15} className="max-w-5xl mx-auto">
-          <h1 className="text-4xl md:text-6xl lg:text-7xl font-black tracking-tight text-white mb-6 leading-[1.1]" dangerouslySetInnerHTML={{ __html: t.heroTitle }} />
-        </FadeIn>
-        <FadeIn delay={0.25} className="max-w-3xl mx-auto">
-          <p className="text-lg md:text-2xl text-neutral-400 mb-10 font-light leading-relaxed" dangerouslySetInnerHTML={{ __html: t.heroSub }} />
-        </FadeIn>
-        <FadeIn delay={0.35}>
-          <CTAButton text={t.cta} sub={t.ctaSub} />
-        </FadeIn>
-        <div className="mt-10 flex flex-wrap justify-center items-center gap-6 text-sm text-neutral-500">
-           <div className="flex items-center gap-2"><Users size={16} className="text-emerald-500" /> <span><strong className="text-white">{t.socialUsers}</strong></span></div>
-           <div className="flex items-center gap-2"><ShieldCheck size={16} className="text-emerald-500" /> <span>{t.socialShield}</span></div>
+
+          {/* LADO DIREITO: A IMAGEM DE AUTORIDADE */}
+          <FadeIn delay={0.4} className="relative mt-8 lg:mt-0 hidden lg:block">
+            <div className="relative group perspective-1000">
+              {/* Efeito Glow atrás da foto */}
+              <div className="absolute inset-0 bg-gradient-to-tr from-emerald-500/20 to-cyan-500/20 rounded-[3rem] blur-3xl -z-10 group-hover:scale-110 transition-transform duration-700" />
+              
+              {/* Moldura Glassmorphism */}
+              <div className="relative border border-white/10 rounded-[3rem] overflow-hidden bg-black/40 backdrop-blur-md p-1 shadow-2xl">
+                <img 
+                  src="/expert-hero.png" 
+                  alt="Founder Expert" 
+                  className="w-full h-auto object-cover rounded-[2.8rem] hover:scale-[1.02] transition-transform duration-500 grayscale-[20%] hover:grayscale-0"
+                />
+                
+                {/* Overlay de autoridade (estilo ZapSuite) */}
+                <div className="absolute bottom-6 left-6 right-6 bg-black/60 backdrop-blur-xl border border-white/20 p-6 rounded-3xl">
+                   <div className="flex items-center justify-between">
+                      <div>
+                        <p className="text-emerald-400 text-xs font-black uppercase tracking-widest mb-1">{t.authorSubtitle}</p>
+                        <p className="text-white font-bold text-xl">{t.authorName}</p>
+                      </div>
+                      <div className="bg-emerald-500/20 p-3 rounded-2xl">
+                        <TrendingUp size={24} className="text-emerald-400" />
+                      </div>
+                   </div>
+                </div>
+              </div>
+            </div>
+          </FadeIn>
+
         </div>
       </section>
 
